@@ -1,6 +1,6 @@
 **How SCM shall work in Lavinder**
 
-As lavinder is a fork of qtile we shall use the [official qtile repo](https://github.com/qtile/qtile.git) as our `"remote downstream"` and our own develop and master as `upstream` and `downstream`.
+As lavinder is a fork of qtile we shall use the [official qtile repo](https://github.com/qtile/qtile.git) as our `"remote downstream"` and our own repo as `upstream` and `downstream`.
 
 **Remote Namings**
 
