@@ -4,8 +4,8 @@ Here you can find some useful info, theoretical or practical on Desktop Environm
 
 ### Libraries docs
 * [pyxlib](http://python-xlib.sourceforge.net/doc/html/index.html)
-* [pywayland impl1](https://github.com/flacjacket/pywayland)
-* [pywayland impl2](https://github.com/sde1000/python-wayland)
+* [pywayland #1](https://github.com/flacjacket/pywayland)
+* [pywayland #2](https://github.com/sde1000/python-wayland)
 
 ### Relevant exemplary projects
 * [Qtile](https://github.com/qtile/qtile)
@@ -14,6 +14,6 @@ Here you can find some useful info, theoretical or practical on Desktop Environm
 
 ### Theoretical info
 * [archwiki](https://wiki.archlinux.org/index.php/window_manager)
-* [blog article](https://ambrevar.xyz/de/)
-* [blog article](https://sqizit.bartletts.id.au/2011/03/28/how-to-write-a-window-manager-in-python/) - python
+* [blog article #1](https://ambrevar.xyz/de/)
+* [blog article #2](https://sqizit.bartletts.id.au/2011/03/28/how-to-write-a-window-manager-in-python/) - python
 
