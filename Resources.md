@@ -1,4 +1,3 @@
-## Resources
 
 Here you can find some useful info, theoretical or practical on Desktop Environments and Window Managers, as well as exemplary projects.
 
