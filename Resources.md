@@ -5,6 +5,7 @@ Here you can find some useful info, theoretical or practical on Desktop Environm
 * [pyxlib](http://python-xlib.sourceforge.net/doc/html/index.html)
 * [pywayland #1](https://github.com/flacjacket/pywayland)
 * [pywayland #2](https://github.com/sde1000/python-wayland)
+* [PyGTK docs](https://pygobject.readthedocs.io/en/latest/)
 
 ### Relevant exemplary projects
 * [Qtile](https://github.com/qtile/qtile)
